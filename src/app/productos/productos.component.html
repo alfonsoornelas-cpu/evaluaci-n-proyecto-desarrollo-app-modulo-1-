@@ -1,0 +1,16 @@
+<ActionBar title="Productos">
+  <NavigationButton text="Menú"></NavigationButton>
+</ActionBar>
+
+<StackLayout class="page-content">
+  <Label [text]="mensajePlataforma" class="info-label"></Label>
+  
+  <ListView [items]="listaProductos" class="list-group">
+    <ng-template let-item="item">
+      <StackLayout class="list-group-item" [nsRouterLink]="['/productos/detalle', item.id]">
+        <Label [text]="item.nombre" class="item-title"></Label>
+        <Label [text]="'$' + item.precio" class="item-price"></Label>
+      </StackLayout>
+    </ng-template>
+  </ListView>
+</StackLayout>

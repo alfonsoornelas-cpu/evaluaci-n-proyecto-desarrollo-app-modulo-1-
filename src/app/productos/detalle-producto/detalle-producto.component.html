@@ -1,0 +1,8 @@
+<ActionBar title="Detalle del Producto">
+  <NavigationButton text="Atrás"></NavigationButton>
+</ActionBar>
+
+<StackLayout class="page-content" *ngIf="producto">
+  <Label [text]="producto.nombre" class="h1" style="font-size: 24; font-weight: bold; margin-bottom: 10;"></Label>
+  <Label [text]="'Precio: $' + producto.precio" class="h2" style="font-size: 18; color: #666;"></Label>
+</StackLayout>
